@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Blog</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+    <main class="max-w-2xl mx-auto px-4 py-10 container">
+        <h1 class="text-4xl font-bold text-center mb-8">Welcome to My Personal Blog</h1>
+
+        <section class="bg-white rounded-xl shadow p-6 mb-8 form-section">
+            <h2 class="bg-white rounded-xl shadow p-6 mb-8" id="form-heading">Create a New Post</h2>
+            <form id="post-form" novalidate class="bg-white rounded-xl shadow p-6 mb-8">
+            
+                <!-- Post Title -->
+                <div>
+                    <label for="post-title" class="block font-medium mb-1">Title</label>
+                    <input type="text" id="post-title"
+                        class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                    <span id="title-error" class="block text-red-600 text-sm mt-1"></span>
+                </div>
+
+                <!-- post text section -->
+        <div>
+            <label for="post-content" class="block font-medium mb-1">Content</label>
+            <textarea id="post-content"
+                class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+            <span id="content-error" class="block text-red-600 text-sm mt-1"></span>
+        </div>
+
+        <!-- button section -->
+        <div class="text-center">
+            <button type="submit" id="submit-btn" class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Publish Post</button>
+            <button type="reset" id="cancel-btn" class="bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600 ml-2">Reset</button>
+        </div>
+
+        <!-- Posts -->
+         <section>
+            <h2 class="text-2xl font-bold mb-4">Posts</h2>
+            <p id="no-posts" class="text-gray-600">No posts yet.</p>
+            <div id="posts-container" class="space-y-4"></div>
+         </section>
+        
+
+
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
